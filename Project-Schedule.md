@@ -3,17 +3,17 @@ Project Schedule
 Work completed so far:
 
 Week 1 (03/23-03/27)
-Finalize project scope and metrics to analyze 
-Begin sequential implementation of Bloom filter and Wu-Manber algorithms 
+- Finalize project scope and metrics to analyze 
+- Begin sequential implementation of Bloom filter and Wu-Manber algorithms 
 
 Week 2 (03/30-04/03)
-Finish sequential implementation of Bloom filter and Wu-Manber algorithms 
-Begin parallel implementation for the Bloom filter and optimizations 
+- Finish sequential implementation of Bloom filter and Wu-Manber algorithms 
+- Begin parallel implementation for the Bloom filter and optimizations 
 
 Week 3 (04/06-04/10)
-Begin writing the project milestone report 
-Continue parallel implementation of the Bloom Filter, and begin optimizations 
-Begin Wu-Manber parallel algorithm pseudocode 
+- Begin writing the project milestone report 
+- Continue parallel implementation of the Bloom Filter, and begin optimizations 
+- Begin Wu-Manber parallel algorithm pseudocode 
 
 
 Work to be completed:
@@ -39,6 +39,6 @@ Complete write up description of code and challenges faced (Tanisha)
 Prepare for the poster session (Erin & Tanisha)
 
 Week 6 (04/28 - 05/1)
-Complete final project report (Erin & Tanisha)
+- Complete final project report (Erin & Tanisha)
 Complete poster (Erin & Tanisha)
 Present poster (Erin & Tanisha)
