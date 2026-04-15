@@ -2,15 +2,15 @@
 
 ### Work completed so far:
 
-Week 1 (03/23-03/27)
+Week 1 (03/23 - 03/27)
 - Finalize project scope and metrics to analyze 
 - Begin sequential implementation of Bloom filter and Wu-Manber algorithms 
 
-Week 2 (03/30-04/03)
+Week 2 (03/30 - 04/03)
 - Finish sequential implementation of Bloom filter and Wu-Manber algorithms 
 - Begin parallel implementation for the Bloom filter and optimizations 
 
-Week 3 (04/06-04/10)
+Week 3 (04/06 - 04/10)
 - Begin writing the project milestone report 
 - Continue parallel implementation of the Bloom Filter, and begin optimizations 
 - Begin Wu-Manber parallel algorithm pseudocode 
