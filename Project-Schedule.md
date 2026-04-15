@@ -1,6 +1,6 @@
-Project Schedule
+# Project Schedule
 
-Work completed so far:
+### Work completed so far:
 
 Week 1 (03/23-03/27)
 - Finalize project scope and metrics to analyze 
@@ -16,7 +16,7 @@ Week 3 (04/06-04/10)
 - Begin Wu-Manber parallel algorithm pseudocode 
 
 
-Work to be completed:
+### Work to be completed:
 
 Week 4 (04/13 - 04/16)
 - Continue implementing additional optimizations on the parallel Bloom filter (Erin & Tanisha)
